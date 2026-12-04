@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-01T12:44:26Z",
+  "generated": "2026-12-04T22:00:40Z",
   "image": "wordcraft",
   "tags": {
     "latest-aarch64": {
-      "app_version": "0.19.1",
+      "app_version": "0.20.1",
       "arch": "aarch64",
-      "generated": "2026-12-01T12:43:32Z",
+      "generated": "2026-12-04T21:59:37Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -273,7 +273,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.7_1,3"
+            "version": "1.30.8_4,3"
           },
           {
             "licenses": [
@@ -287,14 +287,14 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
