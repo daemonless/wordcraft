@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T23:42:13Z",
+  "generated": "2026-12-23T23:55:32Z",
   "image": "wordcraft",
   "tags": {
     "latest-amd64": {
-      "app_version": "0.21.0",
+      "app_version": "0.22.0",
       "arch": "amd64",
-      "generated": "2026-12-17T23:41:17Z",
+      "generated": "2026-12-23T23:54:22Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
