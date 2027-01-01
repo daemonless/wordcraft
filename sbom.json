@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-29T21:37:44Z",
+  "generated": "2027-01-01T21:44:53Z",
   "image": "wordcraft",
   "tags": {
     "latest-amd64": {
       "app_version": "0.22.0",
       "arch": "amd64",
-      "generated": "2026-12-29T21:36:06Z",
+      "generated": "2027-01-01T21:44:16Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -251,6 +251,13 @@
             "licenses": [
               "BSD2CLAUSE"
             ],
+            "name": "daemonless-tools",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
             "name": "dsu",
             "version": "0.1.1"
           },
@@ -266,7 +273,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.9_4,3"
+            "version": "1.30.9_5,3"
           },
           {
             "licenses": [
@@ -308,7 +315,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 41,
+        "freebsd": 42,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -316,7 +323,7 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 41
+        "total": 42
       }
     }
   }
