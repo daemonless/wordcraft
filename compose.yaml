@@ -3,7 +3,7 @@ name: wordcraft
 x-daemonless:
   title: "WordCraft"
   icon: ":material-file-document-edit:"
-  category: "Productivity"
+  category: "Productivity & Docs"
   description: "Open-source, clean-room reimplementation of Microsoft Word in Rust, served as a WebAssembly web app on FreeBSD."
   upstream_url: "https://github.com/storytold/wordcraft"
   web_url: "https://getartcraft.com/apps/wordcraft"
